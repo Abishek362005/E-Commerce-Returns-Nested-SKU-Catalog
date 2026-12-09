@@ -65,35 +65,35 @@ Data Analysis
 
 The project focuses on the following analytical areas:
 
-1. Product Data Standardization**
+1. Product Data Standardization
 
 Maintaining consistent product identifiers, attributes, categories, and product information.
 
-2. Nested JSON Analysis**
+2. Nested JSON Analysis
 
 Understanding and extracting structured product information stored in JSON format.
 
-3. Currency Normalization**
+3. Currency Normalization
 
 Converting multiple currency formats into a common USD representation.
 
-4. Return Reason Analysis**
+4. Return Reason Analysis
 
 Understanding different product return reasons and grouping them into standardized categories.
 
-5. Refund Analysis**
+5. Refund Analysis
 
 Analyzing refund amounts, identifying invalid refunds, and preventing refunds from exceeding product prices.
 
-6. Pareto Analysis (80/20 Rule)**
+6. Pareto Analysis (80/20 Rule)
 
 Identifying the products responsible for the majority of refund losses.
 
-7. Category and Return Analysis**
+7. Category and Return Analysis
 
 Understanding the relationship between product categories and customer return reasons.
 
-8. Price Segmentation**
+8. Price Segmentation
 
 Classifying products into Budget, Mid-Range, and Premium categories based on their prices.
 
